@@ -41,6 +41,27 @@ android {
 
 dependencies {
 
+
+    // 1. librerias retrofit para llamadas a la api
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+
+   // para convertir json de serivido a flask de clase
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+
+    // para enviar y resivier solicitud por internet
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+
+    // para debbug de trafico de datos por consola
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+
+    // coroutines ara que la app no se bloquee ejecuta red en segundo plano
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+
+
+
+
+
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
